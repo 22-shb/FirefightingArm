@@ -1,0 +1,14 @@
+Firmware/MDK-ARM/build/
+Firmware/MDK-ARM/DebugConfig/
+Firmware/MDK-ARM/*.uvguix.*
+Firmware/tests/output/
+__pycache__/
+*.pyc
+
+*.uvoptx
+docs/keil-build.log
+*.axf
+*.hex
+*.mud
+*.onnx
+*.cvimodel
